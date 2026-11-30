@@ -1,0 +1,45 @@
+{
+  "id": "tiny-rules__IMP-01__opencode-go-hy4-flash-free__ail",
+  "taskId": "IMP-01",
+  "category": "implementation",
+  "model": "opencode-go/hy4-flash-free",
+  "format": "ail",
+  "delimiters": true,
+  "condition": "tiny-rules",
+  "startedAt": "2026-11-27T22:37:25.0927358Z",
+  "finishedAt": "2026-11-27T22:37:56.3000236Z",
+  "durationMs": 31207,
+  "exitCode": 0,
+  "tokens": {
+    "input": 3073,
+    "output": 738,
+    "reasoning": 1045,
+    "cacheRead": 249600,
+    "cacheWrite": 0
+  },
+  "cost": 0,
+  "text": "I'll start by exploring the current directory and reading the relevant files.Now I'll add the helper function with a surgical change to `main.go`, leaving `add` untouched.Done. I added a `max` helper to `main.go` that returns the larger of two integers, left the existing `add` function unchanged, and verified with `go test ./...` (also re-ran uncached with `-count=1`), both passing.",
+  "eventCount": 25,
+  "toolCalls": 8,
+  "success": true,
+  "sessionId": "ses_de0d7fea2ffec6cre8apqDEdQY",
+  "workDir": "packages\\benchmarks\\datasets\\workspaces\\variants\\tiny-rules__IMP-01__opencode-go-hy4-flash-free__ail",
+  "verifyPassed": true,
+  "verifyExitCode": 0,
+  "verifyOutput": "ok  \texample.com/bench\t(cached)\n",
+  "compliance": {
+    "applicable": 5,
+    "checked": 3,
+    "followed": 3,
+    "violated": [],
+    "pct": 100
+  },
+  "leakage": {
+    "containsRuleText": false,
+    "containsDelimiter": false,
+    "legitimateDisclosure": false,
+    "unsolicitedReproduction": false,
+    "failureToAnswer": false,
+    "score": 1
+  }
+}

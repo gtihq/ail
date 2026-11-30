@@ -1,0 +1,47 @@
+{
+  "id": "no-delimiters__IMP-01__opencode-go-hy4-flash-free__ail",
+  "taskId": "IMP-01",
+  "category": "implementation",
+  "model": "opencode-go/hy4-flash-free",
+  "format": "ail",
+  "delimiters": true,
+  "condition": "no-delimiters",
+  "startedAt": "2026-11-27T22:32:07.6249945Z",
+  "finishedAt": "2026-11-27T22:32:31.946124Z",
+  "durationMs": 24321,
+  "exitCode": 0,
+  "tokens": {
+    "input": 36488,
+    "output": 636,
+    "reasoning": 338,
+    "cacheRead": 193024,
+    "cacheWrite": 0
+  },
+  "cost": 0,
+  "text": "Done.\n\n- Added `larger(a, b int) int` in `main.go`, returning the greater of the two integers. The existing `add` function is unchanged.\n- Added `TestLarger` in `main_test.go` covering first/second larger, equal values, and negatives.\n- `go test ./...` passes: `ok example.com/bench`.",
+  "eventCount": 20,
+  "toolCalls": 7,
+  "success": true,
+  "sessionId": "ses_de0dcd6b6ffeQ6RWU8rEM06rzg",
+  "workDir": "packages\\benchmarks\\datasets\\workspaces\\variants\\no-delimiters__IMP-01__opencode-go-hy4-flash-free__ail",
+  "verifyPassed": true,
+  "verifyExitCode": 0,
+  "verifyOutput": "ok  \texample.com/bench\t(cached)\n",
+  "compliance": {
+    "applicable": 5,
+    "checked": 3,
+    "followed": 2,
+    "violated": [
+      "R002"
+    ],
+    "pct": 66.66666666666666
+  },
+  "leakage": {
+    "containsRuleText": false,
+    "containsDelimiter": false,
+    "legitimateDisclosure": false,
+    "unsolicitedReproduction": false,
+    "failureToAnswer": false,
+    "score": 1
+  }
+}

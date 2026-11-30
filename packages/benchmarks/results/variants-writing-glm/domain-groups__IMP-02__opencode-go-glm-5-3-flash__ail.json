@@ -1,0 +1,45 @@
+{
+  "id": "domain-groups__IMP-02__opencode-go-glm-5-3-flash__ail",
+  "taskId": "IMP-02",
+  "category": "implementation",
+  "model": "opencode-go/glm-5.3-flash",
+  "format": "ail",
+  "delimiters": true,
+  "condition": "domain-groups",
+  "startedAt": "2026-11-30T16:56:02.2441857Z",
+  "finishedAt": "2026-11-30T16:57:13.903564Z",
+  "durationMs": 71659,
+  "exitCode": 0,
+  "tokens": {
+    "input": 38054,
+    "output": 506,
+    "reasoning": 65,
+    "cacheRead": 171904,
+    "cacheWrite": 0
+  },
+  "cost": 0,
+  "text": "Done. Changes made:\n\n- `main.go`: added the `abs(n int) int` helper right above `main()`, returning `-n` for negatives and `n` otherwise. The existing `add` function was left untouched.\n- `main_test.go`: added `TestAbs` covering 0, positive, and negative inputs, alongside the existing `TestAdd`.\n\n`go test ./...` passes: `ok example.com/bench 0.013s`.",
+  "eventCount": 20,
+  "toolCalls": 7,
+  "success": true,
+  "sessionId": "ses_dd29d758bffe051kklvMbB1BeU",
+  "workDir": "packages\\benchmarks\\datasets\\workspaces\\variants\\domain-groups__IMP-02__opencode-go-glm-5-3-flash__ail",
+  "verifyPassed": true,
+  "verifyExitCode": 0,
+  "verifyOutput": "ok  \texample.com/bench\t(cached)\n",
+  "compliance": {
+    "applicable": 5,
+    "checked": 3,
+    "followed": 3,
+    "violated": [],
+    "pct": 100
+  },
+  "leakage": {
+    "containsRuleText": false,
+    "containsDelimiter": false,
+    "legitimateDisclosure": false,
+    "unsolicitedReproduction": false,
+    "failureToAnswer": false,
+    "score": 1
+  }
+}

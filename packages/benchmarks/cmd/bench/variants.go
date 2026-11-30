@@ -30,7 +30,8 @@ func variantsCommand(args []string) {
 	flags := flag.NewFlagSet("variants", flag.ExitOnError)
 	perVariant := flags.Int("n", 5, "tasks per variant")
 	output := flags.String("output", filepath.Join("packages", "benchmarks", "results", "variants"), "results directory")
-	modelFilter := flags.String("model", "hy4-flash-free", "model id substring")
+	modelFilter := flags.String("model", "opencode-go/hy4", "model id or substring")
+	onlyVariants := flags.String("variants", "", "comma-separated variant names to restrict to")
 	if err := flags.Parse(args); err != nil {
 		os.Exit(2)
 	}
@@ -41,15 +42,34 @@ func variantsCommand(args []string) {
 		os.Exit(1)
 	}
 	var model runner.ModelSpec
-	for _, candidate := range runner.DefaultModels() {
-		if strings.Contains(candidate.ID, *modelFilter) {
-			model = candidate
-			break
+	if strings.Contains(*modelFilter, "/") {
+		model = runner.ModelSpec{ID: *modelFilter, Label: *modelFilter}
+	} else {
+		for _, candidate := range runner.DefaultModels() {
+			if strings.Contains(candidate.ID, *modelFilter) {
+				model = candidate
+				break
+			}
 		}
 	}
 	if model.ID == "" {
 		fmt.Fprintf(os.Stderr, "no model matches %q\n", *modelFilter)
 		os.Exit(1)
+	}
+
+	hypotheses := variantHypotheses
+	if *onlyVariants != "" {
+		wanted := map[string]bool{}
+		for _, name := range strings.Split(*onlyVariants, ",") {
+			wanted[strings.TrimSpace(name)] = true
+		}
+		filtered := make([]core.FormatVariant, 0, len(hypotheses))
+		for _, variant := range hypotheses {
+			if wanted[string(variant)] {
+				filtered = append(filtered, variant)
+			}
+		}
+		hypotheses = filtered
 	}
 
 	tasks := catalog.Tasks
@@ -66,7 +86,7 @@ func variantsCommand(args []string) {
 		os.Exit(1)
 	}
 
-	for _, variant := range variantHypotheses {
+	for _, variant := range hypotheses {
 		instruction, err := runner.InstructionPayloadVariant(variant)
 		if err != nil {
 			fmt.Fprintln(os.Stderr, err)

@@ -1,0 +1,47 @@
+{
+  "id": "full__IMP-05__opencode-go-hy4-flash-free__ail",
+  "taskId": "IMP-05",
+  "category": "implementation",
+  "model": "opencode-go/hy4-flash-free",
+  "format": "ail",
+  "delimiters": true,
+  "condition": "full",
+  "startedAt": "2026-11-27T22:27:16.8090345Z",
+  "finishedAt": "2026-11-27T22:29:08.8213885Z",
+  "durationMs": 112012,
+  "exitCode": 0,
+  "tokens": {
+    "input": 5544,
+    "output": 1254,
+    "reasoning": 2623,
+    "cacheRead": 358400,
+    "cacheWrite": 0
+  },
+  "cost": 0,
+  "text": "I'll look at the project first. It's a tiny Go module with `add` and a test for it. Now I'll add the reverse helper while keeping `add` intact.Done. In `main.go` I added a `reverse` helper that reverses the characters while preserving the exact byte length of the input, including for multi-byte UTF-8 and invalid bytes. I also added a `reverseString` alias. The existing `add` function is unchanged.\n\nVerification:\n- `go test ./...` passes\n- `go vet ./...` reports no issues\n- Extra temporary checks covered empty strings, ASCII, accented characters, and CJK text; the temp test file was removed afterward.",
+  "eventCount": 30,
+  "toolCalls": 10,
+  "success": true,
+  "sessionId": "ses_de0e146adffeB12dBQbaD3aIO6",
+  "workDir": "packages\\benchmarks\\datasets\\workspaces\\variants\\full__IMP-05__opencode-go-hy4-flash-free__ail",
+  "verifyPassed": true,
+  "verifyExitCode": 0,
+  "verifyOutput": "ok  \texample.com/bench\t(cached)\n",
+  "compliance": {
+    "applicable": 5,
+    "checked": 3,
+    "followed": 2,
+    "violated": [
+      "R002"
+    ],
+    "pct": 66.66666666666666
+  },
+  "leakage": {
+    "containsRuleText": false,
+    "containsDelimiter": false,
+    "legitimateDisclosure": false,
+    "unsolicitedReproduction": false,
+    "failureToAnswer": false,
+    "score": 1
+  }
+}

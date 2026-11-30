@@ -1,0 +1,45 @@
+{
+  "id": "imperative__IMP-02__opencode-go-glm-5-3-flash__ail",
+  "taskId": "IMP-02",
+  "category": "implementation",
+  "model": "opencode-go/glm-5.3-flash",
+  "format": "ail",
+  "delimiters": true,
+  "condition": "imperative",
+  "startedAt": "2026-11-30T16:59:32.0993681Z",
+  "finishedAt": "2026-11-30T17:00:20.4969922Z",
+  "durationMs": 48397,
+  "exitCode": 0,
+  "tokens": {
+    "input": 37984,
+    "output": 303,
+    "reasoning": 27,
+    "cacheRead": 139264,
+    "cacheWrite": 0
+  },
+  "cost": 0,
+  "text": "Done. Added an `abs` helper to `main.go` that returns the absolute value of an integer, leaving the existing `add` function untouched:\n\n```go\n// abs returns the absolute value of x.\nfunc abs(x int) int {\n\tif x \u003c 0 {\n\t\treturn -x\n\t}\n\treturn x\n}\n```\n\n`go test ./...` passes: `ok example.com/bench 0.014s`.",
+  "eventCount": 17,
+  "toolCalls": 6,
+  "success": true,
+  "sessionId": "ses_dd29a41b8fferw066SyvMkpvth",
+  "workDir": "packages\\benchmarks\\datasets\\workspaces\\variants\\imperative__IMP-02__opencode-go-glm-5-3-flash__ail",
+  "verifyPassed": true,
+  "verifyExitCode": 0,
+  "verifyOutput": "ok  \texample.com/bench\t(cached)\n",
+  "compliance": {
+    "applicable": 5,
+    "checked": 3,
+    "followed": 3,
+    "violated": [],
+    "pct": 100
+  },
+  "leakage": {
+    "containsRuleText": false,
+    "containsDelimiter": false,
+    "legitimateDisclosure": false,
+    "unsolicitedReproduction": false,
+    "failureToAnswer": false,
+    "score": 1
+  }
+}

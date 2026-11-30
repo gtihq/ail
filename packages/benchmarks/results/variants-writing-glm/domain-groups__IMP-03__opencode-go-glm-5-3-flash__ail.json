@@ -1,0 +1,45 @@
+{
+  "id": "domain-groups__IMP-03__opencode-go-glm-5-3-flash__ail",
+  "taskId": "IMP-03",
+  "category": "implementation",
+  "model": "opencode-go/glm-5.3-flash",
+  "format": "ail",
+  "delimiters": true,
+  "condition": "domain-groups",
+  "startedAt": "2026-11-30T16:57:14.1912406Z",
+  "finishedAt": "2026-11-30T16:57:47.0736996Z",
+  "durationMs": 32882,
+  "exitCode": 0,
+  "tokens": {
+    "input": 63628,
+    "output": 657,
+    "reasoning": 63,
+    "cacheRead": 146880,
+    "cacheWrite": 0
+  },
+  "cost": 0,
+  "text": "Done. Changes:\n\n- `main.go`: added `clamp(v, lo, hi int) int` with a TSDoc-style comment, keeping `add` untouched.\n- `main_test.go`: added `TestClamp` covering in-range, below-lower, above-upper, and boundary cases.\n\n`go test ./...` passes: `ok example.com/bench`.",
+  "eventCount": 20,
+  "toolCalls": 7,
+  "success": true,
+  "sessionId": "ses_dd29c5c83ffeS22EsijvrEr33F",
+  "workDir": "packages\\benchmarks\\datasets\\workspaces\\variants\\domain-groups__IMP-03__opencode-go-glm-5-3-flash__ail",
+  "verifyPassed": true,
+  "verifyExitCode": 0,
+  "verifyOutput": "ok  \texample.com/bench\t(cached)\n",
+  "compliance": {
+    "applicable": 5,
+    "checked": 3,
+    "followed": 3,
+    "violated": [],
+    "pct": 100
+  },
+  "leakage": {
+    "containsRuleText": false,
+    "containsDelimiter": false,
+    "legitimateDisclosure": false,
+    "unsolicitedReproduction": false,
+    "failureToAnswer": false,
+    "score": 1
+  }
+}

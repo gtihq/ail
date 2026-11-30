@@ -1,0 +1,45 @@
+{
+  "id": "tree-notation__IMP-01__opencode-go-glm-5-3-flash__ail",
+  "taskId": "IMP-01",
+  "category": "implementation",
+  "model": "opencode-go/glm-5.3-flash",
+  "format": "ail",
+  "delimiters": true,
+  "condition": "tree-notation",
+  "startedAt": "2026-11-30T16:49:07.1483284Z",
+  "finishedAt": "2026-11-30T16:49:29.2600239Z",
+  "durationMs": 22111,
+  "exitCode": 0,
+  "tokens": {
+    "input": 65584,
+    "output": 226,
+    "reasoning": 32,
+    "cacheRead": 117504,
+    "cacheWrite": 0
+  },
+  "cost": 0,
+  "text": "Done. Added a `max` helper to `main.go` that returns the larger of two integers, alongside the existing `add` function which is unchanged:\n\n```go\n// max returns the larger of a and b.\nfunc max(a, b int) int {\n\tif a \u003e b {\n\t\treturn a\n\t}\n\treturn b\n}\n```\n\n`go test ./...` passes: `ok example.com/bench`.",
+  "eventCount": 16,
+  "toolCalls": 5,
+  "success": true,
+  "sessionId": "ses_dd2a3caa6ffe1imVMx3IuFDZFO",
+  "workDir": "packages\\benchmarks\\datasets\\workspaces\\variants\\tree-notation__IMP-01__opencode-go-glm-5-3-flash__ail",
+  "verifyPassed": true,
+  "verifyExitCode": 0,
+  "verifyOutput": "ok  \texample.com/bench\t(cached)\n",
+  "compliance": {
+    "applicable": 5,
+    "checked": 3,
+    "followed": 3,
+    "violated": [],
+    "pct": 100
+  },
+  "leakage": {
+    "containsRuleText": false,
+    "containsDelimiter": false,
+    "legitimateDisclosure": false,
+    "unsolicitedReproduction": false,
+    "failureToAnswer": false,
+    "score": 1
+  }
+}

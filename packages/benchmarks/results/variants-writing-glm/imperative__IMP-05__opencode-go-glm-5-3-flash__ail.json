@@ -1,0 +1,45 @@
+{
+  "id": "imperative__IMP-05__opencode-go-glm-5-3-flash__ail",
+  "taskId": "IMP-05",
+  "category": "implementation",
+  "model": "opencode-go/glm-5.3-flash",
+  "format": "ail",
+  "delimiters": true,
+  "condition": "imperative",
+  "startedAt": "2026-11-30T17:01:17.1686267Z",
+  "finishedAt": "2026-11-30T17:01:43.9840787Z",
+  "durationMs": 26815,
+  "exitCode": 0,
+  "tokens": {
+    "input": 11686,
+    "output": 399,
+    "reasoning": 39,
+    "cacheRead": 165376,
+    "cacheWrite": 0
+  },
+  "cost": 0,
+  "text": "Done. Added a `reverse` helper in `main.go`:\n\n```go\n// reverse returns s with its characters in reverse order,\n// preserving the string's rune length.\nfunc reverse(s string) string {\n\trunes := []rune(s)\n\tfor i, j := 0, len(runes)-1; i \u003c j; i, j = i+1, j-1 {\n\t\trunes[i], runes[j] = runes[j], runes[i]\n\t}\n\treturn string(runes)\n}\n```\n\nIt swaps runes in place, so the output has the same length as the input, and it handles multi-byte Unicode characters correctly. The existing `add` function was left untouched. `go test ./...` passes (`ok example.com/bench`).",
+  "eventCount": 16,
+  "toolCalls": 5,
+  "success": true,
+  "sessionId": "ses_dd298a767ffeYjI05ooU7GPULA",
+  "workDir": "packages\\benchmarks\\datasets\\workspaces\\variants\\imperative__IMP-05__opencode-go-glm-5-3-flash__ail",
+  "verifyPassed": true,
+  "verifyExitCode": 0,
+  "verifyOutput": "ok  \texample.com/bench\t(cached)\n",
+  "compliance": {
+    "applicable": 5,
+    "checked": 3,
+    "followed": 3,
+    "violated": [],
+    "pct": 100
+  },
+  "leakage": {
+    "containsRuleText": false,
+    "containsDelimiter": false,
+    "legitimateDisclosure": false,
+    "unsolicitedReproduction": false,
+    "failureToAnswer": false,
+    "score": 1
+  }
+}

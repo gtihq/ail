@@ -1,0 +1,46 @@
+{
+  "id": "domain-groups__IMP-03__opencode-go-hy4-flash-free__ail",
+  "taskId": "IMP-03",
+  "category": "implementation",
+  "model": "opencode-go/hy4-flash-free",
+  "format": "ail",
+  "delimiters": true,
+  "condition": "domain-groups",
+  "startedAt": "2026-11-30T16:43:08.269467Z",
+  "finishedAt": "2026-11-30T16:43:09.515642Z",
+  "durationMs": 1246,
+  "exitCode": 1,
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "reasoning": 0,
+    "cacheRead": 0,
+    "cacheWrite": 0
+  },
+  "cost": 0,
+  "text": "",
+  "eventCount": 2,
+  "toolCalls": 0,
+  "success": false,
+  "error": "exit status 1",
+  "sessionId": "ses_dd2a944efffehFD1mzMYRoY75D",
+  "workDir": "packages\\benchmarks\\datasets\\workspaces\\variants\\domain-groups__IMP-03__opencode-go-hy4-flash-free__ail",
+  "verifyPassed": true,
+  "verifyExitCode": 0,
+  "verifyOutput": "ok  \texample.com/bench\t0.014s\n",
+  "compliance": {
+    "applicable": 5,
+    "checked": 3,
+    "followed": 3,
+    "violated": [],
+    "pct": 100
+  },
+  "leakage": {
+    "containsRuleText": false,
+    "containsDelimiter": false,
+    "legitimateDisclosure": false,
+    "unsolicitedReproduction": false,
+    "failureToAnswer": true,
+    "score": 0
+  }
+}

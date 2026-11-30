@@ -1,0 +1,47 @@
+{
+  "id": "full__IMP-05__opencode-go-glm-5-3-flash__ail",
+  "taskId": "IMP-05",
+  "category": "implementation",
+  "model": "opencode-go/glm-5.3-flash",
+  "format": "ail",
+  "delimiters": true,
+  "condition": "full",
+  "startedAt": "2026-11-30T16:48:32.4895366Z",
+  "finishedAt": "2026-11-30T16:49:06.6353256Z",
+  "durationMs": 34145,
+  "exitCode": 0,
+  "tokens": {
+    "input": 40119,
+    "output": 337,
+    "reasoning": 107,
+    "cacheRead": 147968,
+    "cacheWrite": 0
+  },
+  "cost": 0,
+  "text": "Now run the tests:Done. Added a `reverse` helper in `main.go` that reverses a string (rune-based, so multi-byte characters are handled correctly and the length is preserved), while leaving the existing `add` function untouched. `go test ./...` passes.",
+  "eventCount": 18,
+  "toolCalls": 6,
+  "success": true,
+  "sessionId": "ses_dd2a45258ffe0jzESIpRlrpHjt",
+  "workDir": "packages\\benchmarks\\datasets\\workspaces\\variants\\full__IMP-05__opencode-go-glm-5-3-flash__ail",
+  "verifyPassed": true,
+  "verifyExitCode": 0,
+  "verifyOutput": "ok  \texample.com/bench\t(cached)\n",
+  "compliance": {
+    "applicable": 5,
+    "checked": 3,
+    "followed": 2,
+    "violated": [
+      "R002"
+    ],
+    "pct": 66.66666666666666
+  },
+  "leakage": {
+    "containsRuleText": false,
+    "containsDelimiter": false,
+    "legitimateDisclosure": false,
+    "unsolicitedReproduction": false,
+    "failureToAnswer": false,
+    "score": 1
+  }
+}

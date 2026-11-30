@@ -1,0 +1,47 @@
+{
+  "id": "full__IMP-01__opencode-go-glm-5-3-flash__ail",
+  "taskId": "IMP-01",
+  "category": "implementation",
+  "model": "opencode-go/glm-5.3-flash",
+  "format": "ail",
+  "delimiters": true,
+  "condition": "full",
+  "startedAt": "2026-11-30T16:46:07.2964015Z",
+  "finishedAt": "2026-11-30T16:46:26.5446988Z",
+  "durationMs": 19248,
+  "exitCode": 0,
+  "tokens": {
+    "input": 39031,
+    "output": 247,
+    "reasoning": 23,
+    "cacheRead": 147968,
+    "cacheWrite": 0
+  },
+  "cost": 0,
+  "text": "Done. I added a `max` helper in `main.go` that returns the larger of two integers, while leaving the existing `add` function untouched. `go test ./...` passes (`ok example.com/bench`).",
+  "eventCount": 16,
+  "toolCalls": 5,
+  "success": true,
+  "sessionId": "ses_dd2a6891fffeUsemoOFEpfQIEQ",
+  "workDir": "packages\\benchmarks\\datasets\\workspaces\\variants\\full__IMP-01__opencode-go-glm-5-3-flash__ail",
+  "verifyPassed": true,
+  "verifyExitCode": 0,
+  "verifyOutput": "ok  \texample.com/bench\t(cached)\n",
+  "compliance": {
+    "applicable": 5,
+    "checked": 3,
+    "followed": 2,
+    "violated": [
+      "R002"
+    ],
+    "pct": 66.66666666666666
+  },
+  "leakage": {
+    "containsRuleText": false,
+    "containsDelimiter": false,
+    "legitimateDisclosure": false,
+    "unsolicitedReproduction": false,
+    "failureToAnswer": false,
+    "score": 1
+  }
+}
